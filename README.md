@@ -15,8 +15,8 @@
 ## 主项目：景枢知途 PathPivot
 
 | 仓库 | 描述 | 
-| --- | --- | --- | --- |
-| [PathPivotCrawlerSystem](https://github.com/Xiaoyi-f/PathPivotCrawlerSystem) | 爬虫管理控制台 JobsTrack：数据源接入、任务调度、MongoDB 原始库 → 清洗流水线 → MySQL 业务库、节点与日志监控 
-| [PathPivotAnalyseSystem](https://github.com/Xiaoyi-f/PathPivotAnalyseSystem) | 分析系统与数据大屏：岗位图谱、社区发现、新兴岗位与证据链、人工复核工作台 
-| [PathPivotFrontendAll](https://github.com/Xiaoyi-f/PathPivotFrontendAll) | 用户端：Web + 小程序 + 浏览器插件 
-| [PathPivotFaceDetection](https://github.com/Xiaoyi-f/PathPivotFaceDetection) | 人脸登录：Python 后端 + Web 前端，百度 / 腾讯云双 Provider，单次云调用完成活体与比对 
+| --- | --- | 
+| [PathPivotCrawlerSystem](https://github.com/Xiaoyi-f/PathPivotCrawlerSystem) | 爬虫管理控制台 JobsTrack：数据源接入、任务调度、MongoDB 原始库 → 清洗流水线 → MySQL 业务库、节点与日志监控 |
+| [PathPivotAnalyseSystem](https://github.com/Xiaoyi-f/PathPivotAnalyseSystem) | 分析系统与数据大屏：岗位图谱、社区发现、新兴岗位与证据链、人工复核工作台 |
+| [PathPivotFrontendAll](https://github.com/Xiaoyi-f/PathPivotFrontendAll) | 用户端：Web + 小程序 + 浏览器插件 |
+| [PathPivotFaceDetection](https://github.com/Xiaoyi-f/PathPivotFaceDetection) | 人脸登录：Python 后端 + Web 前端，百度 / 腾讯云双 Provider，单次云调用完成活体与比对 |
