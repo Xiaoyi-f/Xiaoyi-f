@@ -25,3 +25,7 @@
 | [Vibe-Learning-Plus](https://github.com/Xiaoyi-f/vibe-learning-plus) | VibeLearning 项目 图片生成回答 逐步讲解知识点 循序渐进 |
 | [CodeVault](https://github.com/Xiaoyi-f/CodeVault) | 极简码仓 随时复习 数据面板观揽 | 
 | [YuKe](https://github.com/Xiaoyi-f/YuKe) | 羽客 - 个人博客 - 存放诸多个人隐私数据 - 暂未公开 Help:个人速找仓库 |
+
+## Recommend 
+
+AI 时代 前端Vscode推荐利用插件Cline进行AI编程 后端IDEA/Pycharm推荐利用Cline进行AI编程 同时 后端建议使用新兴 OpenIDEA AI-Agent集成开发工具
