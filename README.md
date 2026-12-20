@@ -14,26 +14,9 @@
 
 ## 主项目：景枢知途 PathPivot
 
-| 仓库 | 描述 | 技术栈 | ⭐ |
+| 仓库 | 描述 | 
 | --- | --- | --- | --- |
-| [PathPivotCrawlerSystem](https://github.com/Xiaoyi-f/PathPivotCrawlerSystem) | 爬虫管理控制台 JobsTrack：数据源接入、任务调度、MongoDB 原始库 → 清洗流水线 → MySQL 业务库、节点与日志监控 | Vue 3 · TypeScript · Vite 6 · Pinia · Element Plus · ECharts | 1 |
-| [PathPivotAnalyseSystem](https://github.com/Xiaoyi-f/PathPivotAnalyseSystem) | 分析系统与数据大屏：岗位图谱、社区发现、新兴岗位与证据链、人工复核工作台 | Vue 3 · TypeScript · ECharts Graph · Neo4j GDS | 2 |
-| [PathPivotFrontendAll](https://github.com/Xiaoyi-f/PathPivotFrontendAll) | 用户端：Web + 小程序 + 浏览器插件 | Vue 3 · UniApp | 1 |
-| [PathPivotFaceDetection](https://github.com/Xiaoyi-f/PathPivotFaceDetection) | 人脸登录：Python 后端 + Web 前端，百度 / 腾讯云双 Provider，单次云调用完成活体与比对 | Python · FastAPI | 2 |
-
-在建：
-
-- **PathPivotAgentBackend** — Agent / RAG 后端
-- **PathPivotMainBackend** — Spring Boot 主后端
-
-## 数据链路
-
-```text
-数据源 → 爬虫任务 / 定时调度 → MongoDB 原始库 → 清洗流水线 → MySQL 业务库
-                                                ↓
-                                 Neo4j 图谱 → 社区发现 / 新兴岗位 → 分析大屏 → 用户端
-```
-
----
-
-<p align="center"><i>上面六个仓库均为公开仓库，欢迎提 issue、提 PR、点 star。</i></p>
+| [PathPivotCrawlerSystem](https://github.com/Xiaoyi-f/PathPivotCrawlerSystem) | 爬虫管理控制台 JobsTrack：数据源接入、任务调度、MongoDB 原始库 → 清洗流水线 → MySQL 业务库、节点与日志监控 
+| [PathPivotAnalyseSystem](https://github.com/Xiaoyi-f/PathPivotAnalyseSystem) | 分析系统与数据大屏：岗位图谱、社区发现、新兴岗位与证据链、人工复核工作台 
+| [PathPivotFrontendAll](https://github.com/Xiaoyi-f/PathPivotFrontendAll) | 用户端：Web + 小程序 + 浏览器插件 
+| [PathPivotFaceDetection](https://github.com/Xiaoyi-f/PathPivotFaceDetection) | 人脸登录：Python 后端 + Web 前端，百度 / 腾讯云双 Provider，单次云调用完成活体与比对 
