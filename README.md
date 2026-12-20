@@ -33,6 +33,7 @@
 - [私人持续更新灵动岛软件-汐屿](https://github.com/Xiaoyi-f/XiYu-DynamicIsland)
 --- 
 - [开源管理端自动生成项目 - YiDao](https://github.com/Xiaoyi-f/YiDao)
+- [开源一套指令集快速构建所有Vue-Uniapp-Python-Java类项目 - Auxfy]() - `计划中`
 ---
 ## Recommend 
 
