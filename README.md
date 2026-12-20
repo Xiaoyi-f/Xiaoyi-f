@@ -27,7 +27,8 @@
 | [CodeVault](https://github.com/Xiaoyi-f/CodeVault) | 极简码仓 随时复习 数据面板观揽 | 
 | [YuKe](https://github.com/Xiaoyi-f/YuKe) | 羽客 - 个人博客 - 存放诸多个人隐私数据 - 暂未公开 Help:个人速找仓库 |
 
-- [私人持续更新宝藏成长全程资料-VIP学员可共享-Xiaoyi资源仓库](https://github.com/Xiaoyi-f/AIApplicationDevelopmentResource) 
+- [私人持续更新宝藏成长全程资料-VIP学员可共享-Xiaoyi资源仓库](https://github.com/Xiaoyi-f/AIApplicationDevelopmentResource)
+- [开源管理端自动生成项目 - YiDao]()
 
 ## Recommend 
 
