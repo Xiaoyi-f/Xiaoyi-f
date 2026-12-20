@@ -1,6 +1,6 @@
 # Hi，我是小翊 · Xiaoyi-f
 
-**Vue + UniApp + Python + Java 全干 AI 应用开发工程师**
+**Vue + UniApp + Python + Java 全干 AI 应用开发工程师 - FDE**
 
 *Let's use AI to create a better world.*
 
