@@ -26,6 +26,8 @@
 | [CodeVault](https://github.com/Xiaoyi-f/CodeVault) | 极简码仓 随时复习 数据面板观揽 | 
 | [YuKe](https://github.com/Xiaoyi-f/YuKe) | 羽客 - 个人博客 - 存放诸多个人隐私数据 - 暂未公开 Help:个人速找仓库 |
 
+- [私人持续更新宝藏成长全程资料-VIP学员可共享-Xiaoyi资源仓库](https://github.com/Xiaoyi-f/AIApplicationDevelopmentResource) 
+
 ## Recommend 
 
 AI 时代 前端Vscode推荐利用插件Cline进行AI编程 后端IDEA/Pycharm推荐利用Cline进行AI编程 同时 后端建议使用新兴 OpenIDEA AI-Agent集成开发工具 - Cline Vscode Pycharm IDEA OpenIDEA 均为 相关开源 项目 
