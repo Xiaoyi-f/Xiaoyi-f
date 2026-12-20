@@ -10,7 +10,7 @@
 
 - 一名 19 岁的全干开发者 / 独立开发者，后端、前端、数据采集、自动化、AI Agent 一条龙
 - 正在做 **景枢知途 PathPivot**：面向求职者端的岗位情报系统，链路是「采集 → 清洗 → 图谱分析 → 用户端触达」
-- 也在给开源项目提 PR：`hutool` / `Sa-Token` / `element-plus` / `vueuse` / `vant`
+- 也在给开源项目提 PR：`hutool` / `Sa-Token` / `element-plus` / `vueuse` / `vant` / `mybatis-plus` / `unocss` / 
 
 ## 主项目：景枢知途 PathPivot
 
