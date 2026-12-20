@@ -20,3 +20,8 @@
 | [PathPivotAnalyseSystem](https://github.com/Xiaoyi-f/PathPivotAnalyseSystem) | 分析系统与数据大屏：岗位图谱、社区发现、新兴岗位与证据链、人工复核工作台 |
 | [PathPivotFrontendAll](https://github.com/Xiaoyi-f/PathPivotFrontendAll) | 用户端：Web + 小程序 + 浏览器插件 |
 | [PathPivotFaceDetection](https://github.com/Xiaoyi-f/PathPivotFaceDetection) | 人脸登录：Python 后端 + Web 前端，百度 / 腾讯云双 Provider，单次云调用完成活体与比对 |
+| [PathPivotMainBackend](https://github.com/Xiaoyi-f/PathPivotMainBackend) | Java语言构建 - SpringBoot 项目 - PathPivot 项目业务后端 |
+| [PathPivotAgentBackend](https://github.com/Xiaoyi-f/PathPivotAgentBackend) | PathPivot 项目 Agent 模块 | 
+| [Vibe-Learning-Plus](https://github.com/Xiaoyi-f/vibe-learning-plus) | VibeLearning 项目 图片生成回答 逐步讲解知识点 循序渐进 |
+| [CodeVault](https://github.com/Xiaoyi-f/CodeVault) | 极简码仓 随时复习 数据面板观揽 | 
+| [YuKe](https://github.com/Xiaoyi-f/YuKe) | 羽客 - 个人博客 - 存放诸多个人隐私数据 - 暂未公开 Help:个人速找仓库 |
