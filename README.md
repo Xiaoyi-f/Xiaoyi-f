@@ -12,16 +12,6 @@
 - 正在做 **景枢知途 PathPivot**：面向求职者端的岗位情报系统，链路是「采集 → 清洗 → 图谱分析 → 用户端触达」
 - 也在给开源项目提 PR：`hutool` / `Sa-Token` / `element-plus` / `vueuse` / `vant`
 
-## 技术栈
-
-| 方向 | 技术 |
-| --- | --- |
-| 后端 | Spring Boot 3 · MyBatis-Plus · RabbitMQ · Netty-SocketIO · Knife4j |
-| 存储 | MySQL · Redis · MongoDB · Neo4j（Cypher / GDS） |
-| 数据 / AI | Python · requests / BeautifulSoup / Playwright · pandas · FastAPI · LangChain / LangGraph · Ollama |
-| 前端 | Vue 3 · Vite · Element Plus · Pinia · TypeScript · UniApp |
-| 部署 | Docker · Nginx · 阿里云 OSS · CI/CD |
-
 ## 主项目：景枢知途 PathPivot
 
 | 仓库 | 描述 | 技术栈 | ⭐ |
