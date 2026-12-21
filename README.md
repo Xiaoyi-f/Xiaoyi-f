@@ -37,4 +37,4 @@
 ---
 ## Recommend 
 
-AI 时代 前端Vscode推荐利用插件Cline进行AI编程 后端IDEA/Pycharm推荐利用Cline进行AI编程 同时 后端建议使用新兴 OpenIDEA AI-Agent集成开发工具 - Cline Vscode Pycharm IDEA OpenIDEA 均为 相关开源 项目 
+AI 时代 前端Vscode推荐利用插件Cline进行AI编程 后端IDEA/Pycharm推荐利用Cline进行AI编程 同时 脚本类项目推荐使用 OpenIDEA AI-Agent集成开发工具 - Cline Vscode Pycharm IDEA OpenIDEA 均为 相关开源 项目 
